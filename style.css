@@ -1,9 +1,290 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #101010;
+  color: #f0eee9;
+  font-family: 'Manrope', Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.nav {
+  height: 76px;
+  padding: 0 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  border-bottom: 1px solid #ffffff25;
+}
+
+.brand {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.brand span {
+  color: #e21b28;
+}
+
+.nav nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav nav a,
+.nav-cta {
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.nav nav a:hover {
+  color: #e21b28;
+}
+
+.nav-cta {
+  border: 1px solid white;
+  padding: 12px 16px;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 760px;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 11vw;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  background: url("assets/bike-fog.jpg") center/cover;
+  filter: grayscale(1) brightness(.55);
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.25)
+  );
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 30px;
+  border: 1px solid rgba(226,27,40,.18);
+  pointer-events: none;
+  z-index: 2;
+  animation: lensPulse 7s ease-in-out infinite;
+}
+
+@keyframes lensPulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: .55;
+  }
+  50% {
+    transform: scale(1.02) rotate(.5deg);
+    opacity: 1;
+  }
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 3;
+  animation: heroReveal 1.5s ease-out both;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  font-size: clamp(75px, 13vw, 180px);
+  line-height: .85;
+  letter-spacing: -.08em;
+}
+
+.hero h1 em {
+  color: #e21b28;
+}
+
+.hero-sub {
+  font-family: monospace;
+  line-height: 2;
+  letter-spacing: 2px;
+}
+
+.round-link {
+  display: inline-flex;
+  gap: 25px;
+  border: 1px solid white;
+  padding: 16px 22px;
+  border-radius: 40px;
+  margin-top: 25px;
+  transition: .4s;
+}
+
+.round-link:hover {
+  background: #e21b28;
+  border-color: #e21b28;
+  transform: translateY(-5px) scale(1.04);
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 110px 11vw;
+}
+
+.section-tag,
+.eyebrow {
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #c6a17b;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 5vw;
+  border-bottom: 1px solid #333;
+}
+
+.intro h2,
+.section-heading h2,
+.contact h2 {
+  font-size: clamp(55px, 8vw, 110px);
+  line-height: .95;
+  letter-spacing: -.07em;
+}
+
+.intro h2 em,
+.section-heading h2 em {
+  color: #e21b28;
+}
+
+.intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.intro-bottom p {
+  max-width: 520px;
+  line-height: 1.9;
+  color: #aaa;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px 20px;
+}
+
+.gallery-item {
+  margin: 0;
+  overflow: hidden;
+}
+
+.gallery-item.wide {
+  grid-column: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  transition: transform .7s, filter .7s;
+}
+
+.gallery-item.wide img {
+  height: 510px;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+  filter: brightness(1.15);
+}
+
+.gallery figcaption {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+/* VIDEO REELS */
+
+.film-heading {
+  margin: 100px 0 30px;
+}
+
+.film-heading h3 {
+  font-size: 65px;
+}
+
+.film-heading em {
+  color: #e21b28;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.video-grid video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  background: black;
+}
+
+/* VIDEO POPUP */
+
 .video-popup {
   display: none;
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: rgba(0,0,0,0.95);
+  background: rgba(0,0,0,.97);
   align-items: center;
   justify-content: center;
   padding: 20px;
@@ -27,43 +308,129 @@
   cursor: pointer;
   font-size: 20px;
 }
-/* CINEMATIC ANIMATION */
 
-.hero:before {
-  border-color: rgba(226,27,40,0.18);
-  animation: lensPulse 7s ease-in-out infinite;
+/* CONTACT */
+
+.contact {
+  background: #e21b28;
+  color: white;
 }
 
-@keyframes lensPulse {
-  0%, 100% {
-    transform: scale(1) rotate(0deg);
-    opacity: 0.55;
+.contact .eyebrow,
+.contact .section-tag {
+  color: #fff;
+}
+
+.contact h2 em {
+  color: #111;
+}
+
+.contact-email {
+  font-family: monospace;
+  font-size: 18px;
+  border-bottom: 1px solid white;
+  padding-bottom: 12px;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 55px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.socials a:hover {
+  color: black;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 30px 5vw;
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 700px) {
+
+  .nav {
+    padding: 0 6vw;
   }
-  50% {
-    transform: scale(1.06) rotate(8deg);
-    opacity: 1;
+
+  .nav nav {
+    gap: 12px;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .hero {
+    min-height: 680px;
+    padding: 0 7vw;
+  }
+
+  .hero h1 {
+    font-size: 19vw;
+  }
+
+  .section {
+    padding: 80px 7vw;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-bottom {
+    display: block;
+  }
+
+  .gallery {
+    gap: 25px 12px;
+  }
+
+  .gallery-item img {
+    height: 230px;
+  }
+
+  .gallery-item.wide img {
+    height: 270px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .video-grid video {
+    aspect-ratio: 16/9;
+  }
+
+  .socials {
+    gap: 18px;
+  }
+
+  footer {
+    flex-wrap: wrap;
+    gap: 15px;
   }
 }
 
-.hero-content {
-  animation: heroReveal 1.5s ease-out both;
+/* SMOOTH ANIMATIONS */
+
+.gallery-item,
+.video-grid video {
+  animation: heroReveal 1s ease both;
 }
 
-@keyframes heroReveal {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.main-btn {
-  transition: all 0.4s ease;
-}
-
-.main-btn:hover {
-  transform: translateY(-5px) scale(1.04);
+::selection {
+  background: #e21b28;
+  color: white;
 }
