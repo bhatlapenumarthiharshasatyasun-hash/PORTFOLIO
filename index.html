@@ -4,188 +4,291 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HARSHA FILMS | Filmmaker</title>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<title>Harsha | Photography & Multimedia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#080808;color:#fff;font-family:Montserrat,sans-serif}
-a{color:inherit;text-decoration:none}
-.navbar{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #292929;position:absolute;top:0;width:100%;z-index:5}
-.logo{font-size:25px;font-weight:900;letter-spacing:-2px}
-.logo span,.red{color:#e21b28}
-nav{display:flex;gap:30px}
-nav a,.nav-btn{font-size:10px;letter-spacing:2px;font-weight:700}
-nav a:hover,.socials a:hover{color:#e21b28}
-.nav-btn{border:1px solid #e21b28;padding:12px 18px}
-.hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:130px 9% 90px;background:radial-gradient(ellipse at 75% 50%,#321116 0%,#151012 35%,#080808 72%)}
-.hero:before{content:"";position:absolute;width:570px;height:570px;border:1px solid #ffffff14;border-radius:50%;right:8%;top:15%;box-shadow:0 0 0 65px #ffffff06,0 0 0 130px #ffffff04}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.9%,#ffffff08 50%,transparent 50.1%);pointer-events:none}
-.hero-content{position:relative;z-index:2}
-.eyebrow,.section-label{font-size:11px;letter-spacing:5px;color:#e21b28;font-weight:700;margin-bottom:25px}
-.hero h1{font-family:Oswald,sans-serif;font-size:clamp(85px,14vw,190px);line-height:.82;letter-spacing:-5px;font-weight:700}
-.hero h1 span{color:transparent;-webkit-text-stroke:1px white}
-.hero-description{font-size:11px;line-height:2.3;letter-spacing:3px;margin-top:30px;color:#aaa}
-.main-btn{display:inline-block;margin-top:35px;padding:17px 25px;background:#e21b28;font-size:10px;letter-spacing:2px;font-weight:700;transition:.3s}
-.main-btn:hover{background:#fff;color:#080808;transform:translateY(-4px)}
-.hero-bottom{position:absolute;bottom:30px;left:9%;right:9%;display:flex;justify-content:space-between;color:#888;font-size:9px;letter-spacing:2px}
-.section{padding:120px 9%}
-.about{background:#101010}
-.section h2{font-family:Oswald,sans-serif;font-size:clamp(45px,8vw,95px);line-height:1.05}
-.section h2 span{color:#e21b28}
-.about-text{max-width:650px;font-size:15px;line-height:2;color:#aaa;margin:30px 0}
-.text-link{font-size:11px;letter-spacing:2px;border-bottom:1px solid #e21b28;padding-bottom:10px}
-.work{background:#080808}
-.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:55px}
-.work-card{height:290px;position:relative;overflow:hidden;background:linear-gradient(135deg,#301216,#131313 70%);border:1px solid #333;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;transition:.35s}
-.work-card:nth-child(2){background:linear-gradient(135deg,#242424,#111)}
-.work-card:nth-child(3){background:linear-gradient(135deg,#44151b,#111)}
-.work-card:nth-child(4){background:linear-gradient(135deg,#292929,#111)}
-.work-card:hover{transform:translateY(-7px);border-color:#e21b28}
-.work-card .number{font-size:12px;color:#e21b28;margin-bottom:15px}
-.work-card h3{font-family:Oswald,sans-serif;font-size:35px}
-.work-card p{font-size:9px;color:#aaa;letter-spacing:2px;margin-top:10px}
-.contact{background:#111;text-align:center}
-.contact h2{margin:30px 0}
-.contact-link{display:inline-block;background:#e21b28;padding:18px 35px;font-size:11px;letter-spacing:2px;font-weight:700;margin:25px}
-.socials{display:flex;justify-content:center;gap:35px;margin-top:45px}
-.socials a{font-size:10px;letter-spacing:2px}
-footer{padding:25px 9%;display:flex;justify-content:space-between;color:#777;font-size:9px;letter-spacing:2px;border-top:1px solid #333}
+
+body{
+ font-family:Poppins,sans-serif;
+ background:#d0d0ce;
+ color:#111;
+ overflow-x:hidden;
+}
+
+.hero{
+ min-height:100vh;
+ position:relative;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:70px 5%;
+ overflow:hidden;
+}
+
+.hero-bg{
+ position:absolute;
+ inset:0;
+ background:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,.05)),
+ url('harshafilms.jpg') center/cover;
+ filter:grayscale(35%);
+ opacity:.32;
+}
+
+.hero-content{
+ position:relative;
+ z-index:2;
+ width:100%;
+ max-width:1150px;
+ text-align:center;
+ animation:reveal 1.4s ease;
+}
+
+.small-title{
+ font-size:25px;
+ letter-spacing:7px;
+}
+
+h1{
+ font-size:clamp(55px,10vw,120px);
+ line-height:1.1;
+ font-weight:800;
+ color:white;
+ text-shadow:0 4px 20px #555;
+}
+
+.profile-layout{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:25px;
+ margin-top:45px;
+ flex-wrap:wrap;
+}
+
+.info{
+ background:rgba(255,255,255,.85);
+ padding:25px;
+ border-radius:18px;
+ width:340px;
+ box-shadow:0 10px 30px #0002;
+}
+
+.info h3{margin-bottom:10px}
+
+.info p{
+ font-size:13px;
+ line-height:1.8;
+ color:#444;
+}
+
+.photo{
+ width:310px;
+ height:370px;
+ object-fit:cover;
+ border-radius:20px;
+ box-shadow:0 15px 35px #0004;
+ transition:.5s;
+}
+
+.photo:hover{transform:scale(1.04)}
+
+.skills{
+ background:#252525;
+ color:white;
+ padding:22px;
+ border-radius:18px;
+ width:260px;
+ text-align:left;
+}
+
+.skills h3{text-align:center;margin-bottom:15px}
+
+.skills p{
+ padding:12px 5px;
+ border-bottom:1px solid #555;
+ font-size:14px;
+}
+
+.skills span{float:right;color:#ff554b}
+
+.main-btn{
+ display:inline-block;
+ margin-top:20px;
+ padding:12px 35px;
+ background:#e52b35;
+ color:white;
+ text-decoration:none;
+ border-radius:30px;
+ font-weight:600;
+ transition:.3s;
+}
+
+.main-btn:hover{
+ background:#111;
+ transform:translateY(-4px);
+}
+
+.social{
+ margin-top:30px;
+ display:flex;
+ justify-content:center;
+ gap:15px;
+ flex-wrap:wrap;
+}
+
+.social a{
+ text-decoration:none;
+ color:white;
+ background:#111;
+ padding:12px 20px;
+ border-radius:30px;
+ font-size:13px;
+ transition:.3s;
+}
+
+.social a:hover{background:#e52b35}
+
+.gallery{
+ padding:75px 7%;
+ background:#111;
+ color:white;
+ text-align:center;
+}
+
+.gallery h2{
+ font-size:42px;
+ margin-bottom:12px;
+}
+
+.gallery .sub{
+ color:#aaa;
+ margin-bottom:35px;
+}
+
+.gallery-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:18px;
+}
+
+.gallery-grid img{
+ width:100%;
+ height:290px;
+ object-fit:cover;
+ border-radius:12px;
+ transition:.5s;
+ cursor:pointer;
+}
+
+.gallery-grid img:hover{
+ transform:scale(1.035);
+ filter:brightness(.8);
+}
+
+.contact{
+ padding:70px 20px;
+ text-align:center;
+ background:#d0d0ce;
+}
+
+.contact h2{font-size:38px}
+
+.contact p{margin:15px;color:#555}
+
+footer{
+ padding:20px;
+ text-align:center;
+ background:#111;
+ color:white;
+ font-size:12px;
+}
+
+@keyframes reveal{
+ from{opacity:0;transform:translateY(40px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
 @media(max-width:700px){
- .navbar{padding:0 5%;height:70px}
- nav{gap:12px}
- nav a{font-size:8px;letter-spacing:0}
- .nav-btn{display:none}
- .hero{padding:130px 6% 100px}
- .hero h1{font-size:clamp(75px,18vw,125px);letter-spacing:-3px}
- .hero:before{right:-55%;top:25%;width:400px;height:400px}
- .hero-bottom{left:6%;right:6%;font-size:7px}
- .section{padding:85px 6%}
- .work-grid{grid-template-columns:1fr}
- .work-card{height:240px}
- .socials{gap:18px;flex-wrap:wrap}
- footer{padding:22px 6%;font-size:8px}
+ .hero{padding:55px 15px}
+ .profile-layout{flex-direction:column}
+ .info,.skills{width:100%;max-width:350px}
+ .photo{width:260px;height:310px}
+ h1{font-size:55px}
+ .small-title{font-size:18px}
+ .gallery h2{font-size:30px}
 }
-/* 3D MOUSE MOVEMENT */
-
-.hero-content h1 {
-  transform: perspective(1000px)
-    rotateX(var(--rx, 0deg))
-    rotateY(var(--ry, 0deg));
-  transform-style: preserve-3d;
-  transition: transform 0.18s ease-out;
-  will-change: transform;
-}
-
-.hero-content {
-  transition: translate 0.2s ease-out;
-}
-
-.hero-visual {
-  transition: translate 0.2s ease-out;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-content h1,
-  .hero-content,
-  .hero-visual {
-    transition: none;
-  }
-}
-
 </style>
 </head>
 
 <body>
 
-<header class="navbar">
- <a class="logo" href="#home">HARSHA<span>.</span></a>
- <nav>
-  <a href="#home">HOME</a>
-  <a href="#about">ABOUT</a>
-  <a href="#work">WORKS</a>
-  <a href="#contact">CONTACT</a>
- </nav>
- <a href="#contact" class="nav-btn">LET'S TALK ↗</a>
-</header>
+<section class="hero">
+<div class="hero-bg"></div>
 
-<section class="hero" id="home">
- <div class="hero-content">
-  <p class="eyebrow">WELCOME TO MY WORLD</p>
-  <h1>HARSHA<br><span>FILMS</span></h1>
-  <p class="hero-description">
-   FILMMAKER · CINEMATOGRAPHER · VFX<br>
-   EDITOR · VISUAL STORYTELLER
-  </p>
-  <a href="#work" class="main-btn">EXPLORE MY WORK ↗</a>
- </div>
- <div class="hero-bottom">
-  <span>HARSHA BHATLAPENUMARTHI</span>
-  <span>SCROLL TO EXPLORE ↓</span>
- </div>
+<div class="hero-content">
+
+<p class="small-title">PHOTOGRAPHY & FILMS</p>
+<h1>HARSHA</h1>
+
+<div class="profile-layout">
+
+<div class="info">
+<h3>Photographer, Creator</h3>
+<p>
+I'm Harsha, a passionate photographer and visual storyteller.
+I capture beautiful moments, nature, streets, architecture
+and everyday life through my lens.
+</p>
+<a class="main-btn" href="mailto:satyaaa576@gmail.com">HIRE ME</a>
+</div>
+
+<img class="photo" src="harshafilms.jpg" alt="Harsha Photography">
+
+<div class="skills">
+<h3>MY SKILLS</h3>
+<p>Photography <span>★</span></p>
+<p>Cinematography <span>★</span></p>
+<p>Photo Editing <span>★</span></p>
+<p>Creative Design <span>★</span></p>
+<p>Visual Storytelling <span>★</span></p>
+<p>Video Editing <span>★</span></p>
+</div>
+
+</div>
+
+<div class="social">
+<a href="mailto:satyaaa576@gmail.com">EMAIL</a>
+<a href="https://youtube.com/@bhatlapenumarthiharsha?si=BTdyhry0dQrXVDlO" target="_blank">YOUTUBE</a>
+<a href="https://www.instagram.com/hxrshaa.a?cnvx=eDFqMjFidTYwemg1" target="_blank">INSTAGRAM</a>
+</div>
+
+</div>
 </section>
 
-<section class="section about" id="about">
- <p class="section-label">01 — ABOUT ME</p>
- <h2>EVERY FRAME<br>HAS A <span>STORY.</span></h2>
- <p class="about-text">
-  I'm Harsha, a filmmaker and visual storyteller passionate
-  about cinematography, filmmaking, visual effects and editing.
-  I believe every frame has a purpose and every story leaves an impact.
- </p>
- <a class="text-link" href="#contact">LET'S CONNECT ↗</a>
+<section class="gallery" id="work">
+<h2>MY CREATIVE WORLD</h2>
+<p class="sub">Every picture tells a story.</p>
+
+<div class="gallery-grid">
+<img src="2%5B2%5D.jpg" alt="Photography">
+<img src="3%5B1%5D.jpg" alt="Photography">
+<img src="4%5B1%5D.jpg" alt="Photography">
+<img src="f5%5B1%5D.jpg" alt="Photography">
+</div>
 </section>
 
-<section class="section work" id="work">
- <p class="section-label">02 — MY CREATIONS</p>
- <h2>SELECTED <span>WORKS.</span></h2>
- <div class="work-grid">
-  <div class="work-card">
-   <span class="number">01 / FILM</span>
-   <h3>SHORT FILMS</h3>
-   <p>STORIES THROUGH CINEMA</p>
-  </div>
-  <div class="work-card">
-   <span class="number">02 / CAMERA</span>
-   <h3>CINEMATOGRAPHY</h3>
-   <p>FRAMES THAT SPEAK</p>
-  </div>
-  <div class="work-card">
-   <span class="number">03 / POST</span>
-   <h3>VFX & EDITING</h3>
-   <p>CREATING VISUAL MAGIC</p>
-  </div>
-  <div class="work-card">
-   <span class="number">04 / DESIGN</span>
-   <h3>POSTER DESIGN</h3>
-   <p>VISUAL COMMUNICATION</p>
-  </div>
- </div>
-</section>
-
-<section class="section contact" id="contact">
- <p class="section-label">03 — GET IN TOUCH</p>
- <h2>LET'S CREATE<br><span>SOMETHING.</span></h2>
- <a class="contact-link" href="mailto:bhatlapenumarthiharsasatyasun@gmail.com">CONTACT ME ↗</a>
- <div class="socials">
-  <a href="https://www.instagram.com/hxrshaaaaaaaa/" target="_blank">INSTAGRAM ↗</a>
-  <a href="https://youtube.com/@bhatlapenumarthiharsha" target="_blank">YOUTUBE ↗</a>
- </div>
+<section class="contact">
+<h2>LET'S CONNECT</h2>
+<p>Have a project or collaboration in mind?</p>
+<a class="main-btn" href="mailto:satyaaa576@gmail.com">CONTACT ME</a>
 </section>
 
 <footer>
- <span>© 2026 HARSHA FILMS</span>
- <span>EVERY FRAME HAS A PURPOSE.</span>
+© 2026 HARSHA PHOTOGRAPHY | ALL RIGHTS RESERVED
 </footer>
-<!-- VIDEO POPUP -->
-<div id="videoPopup" class="video-popup"
-     onclick="if(event.target === this) closeVideo()">
 
-  <button class="close-video" onclick="closeVideo()">✕</button>
-
-  <video id="popupVideo" controls playsinline></video>
-
-</div>
 </body>
 </html>
